@@ -1,0 +1,13 @@
+lung_env/
+__pycache__/
+*.pyc
+
+data/
+outputs/
+outputs_quick/
+
+models/*.pth
+
+*.log
+*.csv
+*.txt
